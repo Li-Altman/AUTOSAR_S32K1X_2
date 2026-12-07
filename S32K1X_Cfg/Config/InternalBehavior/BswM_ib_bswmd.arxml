@@ -3,6 +3,17 @@
   <AR-PACKAGES>
     <AR-PACKAGE UUID="ff55d029-386d-43a2-b3c2-dfef4c7a5e36">
       <SHORT-NAME>MICROSAR</SHORT-NAME>
+      <ELEMENTS>
+        <BSW-IMPLEMENTATION UUID="4cd6a036-9bc1-4174-b747-2a4f935551a6">
+          <SHORT-NAME>BswM_Impl</SHORT-NAME>
+          <MC-SUPPORT/>
+          <PROGRAMMING-LANGUAGE>C</PROGRAMMING-LANGUAGE>
+          <SW-VERSION>10.03.00</SW-VERSION>
+          <USED-CODE-GENERATOR>DaVinci Configurator</USED-CODE-GENERATOR>
+          <VENDOR-ID>30</VENDOR-ID>
+          <AR-RELEASE-VERSION>4.00.03</AR-RELEASE-VERSION>
+        </BSW-IMPLEMENTATION>
+      </ELEMENTS>
       <AR-PACKAGES>
         <AR-PACKAGE UUID="59db800e-c7e5-4e40-a5ed-3dbd93ab0fee">
           <SHORT-NAME>BswM_ib_bswmd</SHORT-NAME>
@@ -24,6 +35,9 @@
                   </INTERNAL-BEHAVIORS>
                 </BSW-MODULE-DESCRIPTION>
               </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE UUID="e3075b89-37fc-4bdb-b495-7589bc455bf9">
+              <SHORT-NAME>XcpEvents</SHORT-NAME>
             </AR-PACKAGE>
           </AR-PACKAGES>
         </AR-PACKAGE>
