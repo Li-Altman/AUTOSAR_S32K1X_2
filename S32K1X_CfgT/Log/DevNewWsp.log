@@ -1,0 +1,15 @@
+﻿07 Dec 2026 23:13:37 - Saving file AdminDataTemplates.xml (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\AdminDataTemplates.xml)
+07 Dec 2026 23:13:37 - Saving file S32K1X_CfgTest.dcf (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\S32K1X_CfgTest.dcf)
+07 Dec 2026 23:13:37 - Start import
+07 Dec 2026 23:13:37 - Importing file (E:\Programs\Vector\Vector DaVinci Developer 4.6\Bin\Predefines\StandardPackages_AR4.arxml).
+07 Dec 2026 23:13:39 - Importing file (E:\Programs\Vector\Vector DaVinci Developer 4.6\Bin\Predefines\ServicePortInterfaces_4.5.0.arxml).
+07 Dec 2026 23:13:39 - Importing file (E:\Programs\Vector\Vector DaVinci Developer 4.6\Bin\Predefines\ApplicationPortInterfaces_4.5.0.arxml).
+07 Dec 2026 23:13:39 - Importing file (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\AUTOSAR\PlatformTypes_AR4.arxml).
+07 Dec 2026 23:13:39 - Merging imported data
+07 Dec 2026 23:13:41 - Finished import
+07 Dec 2026 23:13:41 - Saving file ProfileSettings.xml (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\ProfileSettings.xml)
+07 Dec 2026 23:13:41 - Saving file Packages.arxml (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\Packages.arxml)
+07 Dec 2026 23:13:42 - Saving file DataTypes.arxml (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\DataTypes.arxml)
+07 Dec 2026 23:13:42 - Saving file PortInterfaces.arxml (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\PortInterfaces.arxml)
+07 Dec 2026 23:13:42 - Saving file S32K1X_CfgT.arxml (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\ECUProjects\S32K1X_CfgT.arxml)
+07 Dec 2026 23:13:42 - Saving file S32K1X_CfgTest.dcf (F:\PROJECT\AutoSARWorkSpace\AUTOSAR_S32K1X_2\S32K1X_CfgT\Config\Developer\S32K1X_CfgTest.dcf)
